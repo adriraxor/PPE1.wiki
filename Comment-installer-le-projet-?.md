@@ -1,5 +1,6 @@
 ## Il est très simple d'installer le site WEB :
 **1)** Téléchargement du code source du site WEB : https://github.com/adriraxor/PPE1/tree/main/CodeSource
+
 2) Téléchargement du script SQL qui va créer la base de données : https://github.com/adriraxor/PPE1/tree/main/database
 3) a) Installation de WAMP / XAMP pour pouvoir héberger son site WEB en local et avoir accès à phpmyadmin ainsi que MySQL
    b) Vous pouvez aussi héberger ce site WEB sous un serveur WEB (docker, VPS etc...)
