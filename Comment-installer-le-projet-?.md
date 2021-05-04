@@ -3,8 +3,9 @@
 
 **2)** Téléchargement du script SQL qui va créer la base de données : https://github.com/adriraxor/PPE1/tree/main/database
 
-**3) _a)_** Installation de WAMP / XAMP pour pouvoir héberger son site WEB en local et avoir accès à phpmyadmin ainsi que MySQL
-   **_b)_** Vous pouvez aussi héberger ce site WEB sous un serveur WEB (docker, VPS etc...)
+**3)**
+**_a)_**Installation de WAMP / XAMP pour pouvoir héberger son site WEB en local et avoir accès à phpmyadmin ainsi que MySQL
+**_b)_**Vous pouvez aussi héberger ce site WEB sous un serveur WEB (docker, VPS etc...)
 
 **_4)_** Vérifiez si besoin les adresses IP dans le code source si des problèmes de connexion à la base de données surviennent
 
