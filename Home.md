@@ -1,1 +1,1 @@
-Welcome to the PPE1 wiki!
+Bienvenue sur le wiki de ce mini projet !
